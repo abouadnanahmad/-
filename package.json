@@ -1,0 +1,7 @@
+{
+  "name":"itqan-accounting-desktop","version":"1.0.0","description":"ITQAN offline-first accounting app",
+  "main":"main.cjs","author":"ITQAN Furniture & Decor","license":"UNLICENSED",
+  "scripts":{"start":"electron .","dist:win":"electron-builder --win nsis portable"},
+  "devDependencies":{"electron":"^35.0.0","electron-builder":"^26.0.12"},
+  "build":{"appId":"com.itqan.accounting","productName":"ITQAN Accounting","directories":{"output":"../release"},"files":["main.cjs","app/**/*"],"win":{"icon":"app/assets/itqan.ico","target":["nsis","portable"]},"nsis":{"oneClick":false,"allowToChangeInstallationDirectory":true,"createDesktopShortcut":true,"createStartMenuShortcut":true}}
+}
